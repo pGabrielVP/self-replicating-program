@@ -1,19 +1,19 @@
-# worm_virus-java
+# self-replicating-program
 
-O código infecta apenas arquivos dentro de uma pasta-alvo, definida na variável pAlvo.
+The code only copies itself to files inside the folder defined in `var pAlvo`
 
-## Executando
+## Running
 
 **Windows**
 
 ```console
-  java .\Virus.java $(cat .\Virus.java -Raw)
+  java .\SelfReplProg.java $(cat .\SelfReplProg.java -Raw)
 ```
 
 **Linux**
 
 ```console
-  java Virus.java "$(cat < Virus.java)"
+  java SelfReplProg.java "$(cat < SelfReplProg.java)"
 ```
 
-[php](https://www.youtube.com/watch?v=2Ra1CCG8Guo)
+inspired by [this video](https://www.youtube.com/watch?v=2Ra1CCG8Guo)
